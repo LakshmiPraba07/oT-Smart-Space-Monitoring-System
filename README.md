@@ -1,2 +1,2 @@
-# oT-Smart-Space-Monitoring-System
+# IoT-Smart-Space-Monitoring-System
 An ESP32-based IoT monitoring system using ultrasonic and motion sensors with ThingSpeak cloud integration.
